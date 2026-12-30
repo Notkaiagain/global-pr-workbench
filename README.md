@@ -4,6 +4,14 @@
 
 Global PR Workbench brings media coverage, outreach and campaign results together in one open-source workspace. It’s built for startups, mid-sized businesses and PR professionals who want to spend less time chasing updates and make a limited budget go further.
 
+![Rotate the stakeholder globe, filter by market and review a launch](assets/walkthrough.gif)
+
+*Explore the stakeholder map across three regions, then review a launch. All examples use fictional data.*
+
+| Morning briefing | Campaign review |
+| --- | --- |
+| [![Coverage, sentiment and recurring themes](assets/overview.jpg)](assets/overview.jpg) | [![Launch coverage and outstanding tasks](assets/review.jpg)](assets/review.jpg) |
+
 ## What each section helps you do
 
 | Section | How it helps |
