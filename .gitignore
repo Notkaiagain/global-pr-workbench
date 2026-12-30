@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local workspace data and secrets
+.*
+!.gitignore
+node_modules/
+__pycache__/
+*.pyc
+*.log
+*.json
+*.csv
+*.txt
+*.pem
+*.key
+*.zip
+private/
