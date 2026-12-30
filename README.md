@@ -2,8 +2,6 @@
 
 **AI for PR professionals.**
 
-[**Try the interactive demo →**](https://global-pr-workbench-demo.sparsecarp5.chatgpt.site/) · No login or API key needed. Choose AI, consumer electronics or electric vehicles. Refresh to reset your edits.
-
 Global PR Workbench brings media coverage, outreach and campaign results together in one open-source workspace. It’s built for startups, mid-sized businesses and PR professionals who want to spend less time chasing updates and make a limited budget go further.
 
 [![Rotate the stakeholder globe, filter by market and review a launch](assets/walkthrough.gif)](https://global-pr-workbench-demo.sparsecarp5.chatgpt.site/#planning)
@@ -36,6 +34,8 @@ Automated monitoring requires an API connection.
 Released under the [MIT Licence](LICENSE). Free to use, modify and adapt for personal and commercial purposes, subject to the licence terms.
 
 Copyright (c) 2027 Kai
+
+[**Try the interactive demo →**](https://global-pr-workbench-demo.sparsecarp5.chatgpt.site/) · No login or API key needed. Choose AI, consumer electronics or electric vehicles. Refresh to reset your edits.
 
 ---
 
